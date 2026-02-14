@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            text-align: center;
+        }
+        .box{
+            text-align: center;
+            height: 300px;
+            width: 300px;
+            border: 2px solid black;
+            border-radius: 50%;
+            margin: 20px auto;
+        }
+        #box1{
+            background-image: radial-gradient(red , yellow);
+        }
+         #box2{
+            background-image: radial-gradient(blue , rgb(166, 166, 132));
+        }
+         #box3{
+            background-image: radial-gradient(
+                red ,
+                yellow ,
+                blue,
+                green,
+                orange,
+                red
+
+            );
+        }
+         #box4{
+            background-image: repeating-radial-gradient(white 0% 10% , rgb(20, 20, 20) 10% 20%)
+        }
+         #box5{
+            background-image: repeating-radial-gradient(red 0% 5% , yellow 5% 10%);
+        }
+        #box6{
+            background-image: radial-gradient(
+                red 0%  10%,
+                yellow 10% 20%,
+                blue 20% 30%,
+                green 30% 40%,
+                orange 40% 50%,
+                red 50% 60% ,
+                purple 60% 70%,
+                wheat 70% 80%,
+                white 80% 90%
+
+
+            );
+        }
+        #box7{
+            background-image: repeating-radial-gradient(
+                red 0%  10%,
+                yellow 10% 20%,
+                blue 20% 30%,
+                green 30% 40%,
+                orange 40% 50%
+            );
+        }
+    </style>
+</head>
+<body>
+    <h1>Radial Gradient</h1>
+    <div class="box" id="box1"></div>
+    <div class="box" id="box2"></div>
+    <div class="box" id="box3"></div>
+    <div class="box" id="box4"></div>
+    <div class="box" id="box5"></div>  
+    <div class="box" id="box6"></div>  
+    <div class="box" id="box7"></div>  
+</body>
+</html>

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+            font-family: "Ubuntu", sans-serif;
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            height: 100vh;
+            /* border: 4px solid rgb(249, 5, 216); */
+        }
+
+        header {
+
+            /* border: 2px solid rgb(195, 205, 69); */
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            height: 80px;
+            box-shadow: rgba(64, 64, 144, 0.1) 0px 1px 0px;
+        }
+
+        aside {
+            width: 20%;
+
+
+        }
+
+        aside img {
+            padding: 20px;
+            width: 200px;
+            height: 80px;
+        }
+
+        nav {
+
+            width: 80%;
+            height: 80px;
+            display: flex;
+            /* justify-content: start; */
+            align-items: center;
+            font-size: 20px;
+            font-family: "Ubuntu", sans-serif;
+            font-weight: 400;
+            /* border: 2px solid rgb(166, 57, 57); */
+
+        }
+
+        ul {
+            /* border: 2px solid rgb(84, 166, 57); */
+            width: 100%;
+            height: 50px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            list-style: none;
+            margin-left: 300px;
+        }
+
+        a {
+            font-size: 15px;
+            text-decoration: none;
+            color: black;
+            /* font-weight: 100; */
+
+        }
+
+        button {
+            padding: 10px;
+            color: white;
+            width: 100px;
+            height: 50px;
+            font-size: 15px;
+            background-color: #014FBD;
+            border-radius: 5px;
+            border: none;
+        }
+
+        main {
+            margin: 0;
+            padding: 30px;
+            width: 100%;
+            height: calc(100vh - 120px);
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            /* border: 4px solid red; */
+        }
+
+        .parent {
+
+            margin: 0;
+            padding: 0;
+            /* border: 2px solid rgb(41, 31, 174); */
+            display: flex;
+            flex-direction: column;
+            /* justify-content: space-evenly; */
+            align-items: start;
+            text-align: start;
+            flex-basis: 45%;
+            width: 200px;
+            height: 250px;
+            box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+            border-radius: 5px;
+        }
+
+
+        img {
+            width: 60px;
+            /* height: 60px; */
+        }
+
+        .logo {
+            /* border: 2px solid black; */
+            margin-left: 20px;
+            width: 550px;
+            height: 100px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+
+        }
+
+        .imglogo {
+            width: 100vw;
+            display: flex;
+            padding-right: 30px;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        section {
+            margin-top: 20px;
+            width: 100%;
+            height: 100px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        h2,
+        p {
+            padding: 10px;
+            text-align: center;
+        }
+
+        .parent>p {
+            padding: 10px;
+            text-align: start;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <aside><img src="./imgi_4_Inextrix_logo-2-1.png" alt=""></aside>
+        <nav>
+            <ul>
+                <li><a href="">SERVICE</a></li>
+                <li><a href="">SOLUTIONS</a></li>
+                <li><a href="">OUR PRODUCTS</a></li>
+                <li><a href="">HIRE DEVELOPERS</a></li>
+                <li><a href="">ABOUT</a></li>
+                <button>Let's Talk</button>
+            </ul>
+        </nav>
+    </header>
+    <section>
+        <h1>Our offerings</h1>
+        <p>Our subject matter experts and technical specialists ensure to give you the benefit of transformative<br>
+            technologies, impressive scale, and supersonic speed.</p>
+    </section>
+    <main>
+        <div class="parent">
+            <h2>VoIP Development</h2>
+            <p>Quality communication propels ambitions and growth in organizations. We build sustainable, scalable, and
+                brilliant real time communication tools that match your vision and business goals with our tailored VoIP
+                development services. </p>
+            <div class="logo">
+                <div class="imglogo">
+                    <img src="	https://i0.wp.com/inextrix.com/wp-content/uploads/2025/10/freeswitch-1-1.webp?fit=80%2C80&ssl=1"
+                        alt="">
+                    <a href="">Freeswitch</a>
+                </div>
+                <div class="imglogo">
+                    <img src="	https://i0.wp.com/inextrix.com/wp-content/uploads/2025/10/asterisk-1-1.webp?fit=80%2C80&ssl=1"
+                        alt="">
+                    <a href="">Asterisk</a>
+                </div>
+                <div class="imglogo">
+                    <img src="	https://i0.wp.com/inextrix.com/wp-content/uploads/2025/10/opensips-2-1.webp?fit=80%2C80&ssl=1"
+                        alt="">
+                    <a href="">Opensips</a>
+                </div>
+                <div class="imglogo">
+                    <img src="	https://i0.wp.com/inextrix.com/wp-content/uploads/2025/10/kamailio-2-1.webp?fit=80%2C80&ssl=1"
+                        alt="">
+                    <a href="">Kamailio</a>
+                </div>
+                <div class="imglogo">
+                    <img src="	https://i0.wp.com/inextrix.com/wp-content/uploads/2025/10/webrtc-2-1.webp?fit=80%2C80&ssl=1"
+                        alt="">
+                    <a href="">Webrtc</a>
+                </div>
+            </div>
+
+        </div>
+        </div>
+        <div class="parent">
+            <h2>Mobile App Development</h2>
+            <p>Extend your reach and clientele with highly engaging mobile applications that fuel up returns and
+                business adaptability. Our native and cross platform mobile app development transforms dreams into
+                amplified revenue generation. </p>
+            <div class="logo">
+                <div class="imglogo">
+                    <img src="	https://i0.wp.com/inextrix.com/wp-content/uploads/2025/10/android-1-1.webp?fit=80%2C80&ssl=1"
+                        alt="">
+                    <a href="">Android</a>
+                </div>
+                <div class="imglogo">
+                    <img src="	https://i0.wp.com/inextrix.com/wp-content/uploads/2025/10/ios-1-1.webp?fit=80%2C80&ssl=1"
+                        alt="">
+                    <a href="">IOS</a>
+                </div>
+                <div class="imglogo">
+                    <img src="	https://i0.wp.com/inextrix.com/wp-content/uploads/2025/10/react-native-1.webp?fit=80%2C80&ssl=1"
+                        alt="">
+                    <a href="">React Native</a>
+                </div>
+                <div class="imglogo">
+                    <img src="https://i0.wp.com/inextrix.com/wp-content/uploads/2025/10/flutter-1-1.webp?fit=80%2C80&ssl=1"
+                        alt="">
+                    <a href="">Flutter</a>
+                </div>
+                <div class="imglogo">
+                    <img src="	https://i0.wp.com/inextrix.com/wp-content/uploads/2025/10/progresiv-web-1.webp?fit=80%2C80&ssl=1"
+                        alt="">
+                    <a href="">Progressive Web</a>
+
+                </div>
+            </div>
+
+        </div>
+
+        </div>
+        <div class="parent">
+            <h2>Web Development</h2>
+            <p>Reduce bounce rates, increase navigation, and improve returning visitors. Bring out the best for your
+                digital presence with an enchanting web app, website, and web products built by the industry’s
+                leading
+                web development company.</p>
+            <div class="logo">
+                <div class="imglogo">
+                    <img src="	https://i0.wp.com/inextrix.com/wp-content/uploads/2025/10/react-native-2.webp?fit=80%2C80&ssl=1"
+                        alt="">
+                    <a href="">React</a>
+                </div>
+                <div class="imglogo">
+                    <img src="	https://i0.wp.com/inextrix.com/wp-content/uploads/2025/10/angular-2-1.webp?fit=80%2C80&ssl=1"
+                        alt="">
+                    <a href="">Angular</a>
+                </div>
+                <div class="imglogo">
+                    <img src="	https://i0.wp.com/inextrix.com/wp-content/uploads/2025/10/node-js-2.webp?fit=80%2C80&ssl=1"
+                        alt="">
+                    <a href="">node.js</a>
+                </div>
+                <div class="imglogo">
+                    <img src="	https://i0.wp.com/inextrix.com/wp-content/uploads/2025/10/laravel-1.webp?fit=80%2C80&ssl=1"
+                        alt="">
+                    <a href="">Laravel</a>
+                </div>
+                <div class="imglogo">
+                    <img src="	https://i0.wp.com/inextrix.com/wp-content/uploads/2025/10/js-1-1.webp?fit=80%2C80&ssl=1"
+                        alt="">
+                    <a href="">Javascript</a>
+                </div>
+            </div>
+
+        </div>
+        </div>
+        <div class="parent">
+            <h2>DevOps Services</h2>
+            <p>Propel your business scale by harmonizing development and operational jobs to build the best quality
+                products and solutions within the shortest time and gain a competitive advantage with our strategic
+                and
+                outstanding DevOps services.</p>
+            <div class="logo">
+                <div class="imglogo">
+                    <img src="https://i0.wp.com/inextrix.com/wp-content/uploads/2025/10/Jenkins-1-1.webp?fit=80%2C80&ssl=1"
+                        alt="">
+                    <a href="">Jenkins</a>
+                </div>
+                <div class="imglogo">
+                    <img src="	https://i0.wp.com/inextrix.com/wp-content/uploads/2025/10/docker-1-1.webp?fit=80%2C80&ssl=1"
+                        alt="">
+                    <a href="">Docker</a>
+                </div>
+                <div class="imglogo">
+                    <img src="	https://i0.wp.com/inextrix.com/wp-content/uploads/2025/10/git-1.webp?fit=80%2C80&ssl=1"
+                        alt="">
+                    <a href="">Git</a>
+                </div>
+                <div class="imglogo">
+                    <img src="	https://i0.wp.com/inextrix.com/wp-content/uploads/2025/10/ansible-1.webp?fit=80%2C80&ssl=1"
+                        alt="">
+                    <a href="">Ansible</a>
+                </div>
+                <div class="imglogo">
+                    <img src="	https://i0.wp.com/inextrix.com/wp-content/uploads/2025/10/kubernetes-1-1.webp?fit=80%2C80&ssl=1"
+                        alt="">
+                    <a href="">Kubernetes</a>
+                </div>
+            </div>
+        </div>
+        </div>
+    </main>
+</body>
+
+</html>

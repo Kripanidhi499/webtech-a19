@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+        .layout {
+            width: 100vw;
+            height: 100vh;
+            display: grid;
+            grid-template-rows: repeat(5, 1fr);
+            grid-template-columns: repeat(4, 1fr);
+            border: 1px solid yellow;
+        }
+
+        .box {
+            width: auto;
+            height: auto;
+            border: 1px solid black;
+        }
+
+        .box1 {
+            /* grid-column: ; */
+            background-image: url("https://media.istockphoto.com/id/625739874/photo/heavy-weight-exercise.jpg?s=612x612&w=0&k=20&c=B1uzJW1DBei2Rx5hnt139tt9dt3L7TbKrpgwbMR-LrI=");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .box2 {
+            grid-column: 2/4;
+            grid-row: 1/5;
+            background-image: url("https://assets-news.housing.com/news/wp-content/uploads/2022/11/25125733/GYM-INTERIORS-FEATURE-compressed.jpg");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .box3 {
+            grid-column: 4;
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuxZGubPIjwEa9lWSqaD66hVN5hqyETMxD3w&s");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .box4 {
+            background-image: url("https://cdn.magicdecor.in/com/2023/10/13181729/Heavy-Lifting-M-710x488.jpg");
+            background-size: cover;
+            background-position: center;
+
+            grid-column: 1;
+            grid-row: 2/6;
+        }
+
+        .box5 {
+            grid-column: 2;
+            background-image: url("https://cdn.shopify.com/s/files/1/0070/7032/articles/AMgoal-setting_HEADER_60c5c089-da89-464d-a3b2-3a30494aa51b.jpg?v=1749677392");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .box6 {
+            /* grid-column: 2; */
+            background-image: url(" https://img.freepik.com/premium-vector/get-started-sign-get-sarted-button-banner-get-started-label-speech-bubble-vector_849264-250.jpg");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .box7 {
+            /* height: 50px; */
+            grid-column: 4;
+            grid-row: 2/6;
+            background-image: url();
+            background-size: cover;
+            background-position: center;
+        }
+
+
+        form {
+            margin-top: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="layout">
+        <div class="box box1"><span>Weight Training</span></div>
+        <div class="box box2"><span id="fitness">Fitness</span></div>
+        <div class="box box3"><span> Traning Programs</span>
+        </div>
+        <div class="box box4"><span>Agility Training</span></div>
+        <div class="box box5"><span>Goal Setting</span></div>
+        <div class="box box6"><span>Get Started</span></div>
+        <div class="box box7">
+            <form>
+                <h1>Register Here</h1>
+                <input type="text" placeholder="Name">
+                <input type="email" name="" id="" placeholder="email">
+                <textarea name="" id="" rows="7" cols="20">Message..</textarea>
+                <button>Send Now</button>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>

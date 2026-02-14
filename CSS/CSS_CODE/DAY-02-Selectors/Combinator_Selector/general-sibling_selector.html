@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combinator Selectors</title>
+    <style>
+         h1~p {
+            background-color: blue;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>General Sibling</h1>
+    <div>
+        <h1>Heading-1</h1>
+        <p>Paragraph-1</p>
+        <main>
+            <h1>heading-2</h1>
+            <p>Paragraph-2</p>
+            <article>
+                <p>Paragraph-3</p>
+            </article>
+        </main>
+        <p>paragraph-6</p>
+
+    </div>
+    <section>
+        <section>
+            <p>paragraph-5</p>
+        </section>
+        <p>Paragraph-4</p>
+    </section>
+    <section>
+        <main>
+            <p>paragraph-5</p>
+        </main>
+        <p>Paragraph-4</p>
+    </section>
+</body>
+
+</html>

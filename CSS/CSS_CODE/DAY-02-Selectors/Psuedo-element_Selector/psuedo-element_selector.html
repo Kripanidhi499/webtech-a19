@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p::first-letter {
+            color: brown;
+            font-size: 50px;
+        }
+
+        #para1::first-line {
+            background-color: aqua;
+        }
+
+        #para1::before {
+            content: "Start";
+            color: yellow;
+            font-size: 50px;
+        }
+
+        #para1::after {
+            content: "End";
+            color: yellow;
+            font-size: 50px;
+        }
+
+        li {
+            color: rgb(18, 18, 6);
+        }
+
+        li::marker {
+            color: blueviolet;
+            font-size: 20px;
+        }
+
+        input {
+            outline: none;
+            caret-color: rgb(128, 0, 0);
+            font-size: 40px;
+        }
+
+        input::placeholder {
+            font-size: 20px;
+            color: aqua;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Psuedo_Class_Selector(::)</h1>
+    <!-- First-letter -->
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+    <!-- Last-line , After ,Before -->
+    <p id="para1">Lorem ipsum dolor sit amet consectetur adipisicing elit. In sunt harum magnam! Eligendi minima,
+        tempore iusto
+        sequi temporibus sunt numquam sint illo exercitationem molestias animi placeat reiciendis, perferendis mollitia
+        itaque!
+        Aliquid incidunt aliquam maiores optio culpa expedita. Maxime vero, nesciunt nisi qui, ea nobis quod
+        voluptatibus dignissimos non accusamus, quam deleniti asperiores vitae incidunt. Quo et in veritatis assumenda
+        libero?
+        Non ad repudiandae consequuntur natus dolore nisi vitae, quo deleniti sunt totam eaque unde possimus assumenda
+        suscipit dolorem necessitatibus maiores dolor quod qui ullam fugit ducimus facilis laboriosam similique. Porro.
+    </p>
+    <!-- Maker -->
+    <ul>
+        <li>List-1</li>
+        <li>List-2</li>
+        <li>List-3</li>
+    </ul>
+    <!-- placeholder -->
+    <input type="text" placeholder="Enter Your Name" name="" id="">
+</body>
+
+</html>

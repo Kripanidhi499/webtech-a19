@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        main {
+            /* margin: 80px; */
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* border: 4px solid gray; */
+
+        }
+
+        .container {
+            width: 100vw;
+            height: 100vh;
+            /* border: 2px solid rgb(162, 15, 15); */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .parent1 {
+            display: flex;
+            flex-basis: 40%;
+            /* border: 3px solid black; */
+            height: 100%;
+            padding: 50px;
+
+        }
+
+        .parent1 h2 {
+            font-size: 30px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .parent1 p {
+            color: gray;
+        }
+
+        .parent1 form {
+            /* border: 1px solid; */
+            width: 80%;
+            margin-top: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+
+        }
+
+        form .input-group {
+            /* border: 1px solid; */
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        form .input-group input {
+            padding: 8px;
+            border: 1px solid rgb(194, 193, 193);
+            outline: none;
+            border-radius: 2px;
+        }
+
+        #remember-group {
+            flex-direction: row;
+            font-size: 15px;
+            justify-content: space-between;
+        }
+
+        a {
+            color: purple;
+            font-weight: 500;
+        }
+
+        #remember-group>span {
+            display: flex;
+            gap: 5px;
+            font-weight: 500;
+        }
+
+        #remember-group>span>input {
+            width: 15px;
+            accent-color: purple;
+        }
+
+        button {
+            padding: 9px 0px;
+            border: 0px;
+            background-color: #62449d;
+            color: white;
+            border-radius: 2px;
+            box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            margin-bottom: 5px;
+            margin-top: 5px;
+        }
+
+        #login {
+            background-color: white;
+            color: black;
+        }
+
+        #account {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            font-size: 14px;
+        }
+
+        #account>span {
+            color: gray;
+        }
+
+        img {
+            width: 25px;
+        }
+
+        .parent2 {
+            flex-basis: 40%;
+            height: 100%;
+            background-image: url(./image.png);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <div class="container">
+            <div class="parent1" id="formdata">
+                <h2>Welcome Back</h2>
+                <p>Please Enter Your details</p>
+                <form>
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+                        <input type="email">
+                    </div>
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <input type="password">
+                    </div>
+                    <div class="input-group" id="remember-group">
+                        <span><input type="checkbox">
+                            remember for 30 days</span>
+                        <a href="">Forget Password</a>
+                    </div>
+                    <div class="input-group">
+                        <button>Sign in</button>
+                    </div>
+
+                    <div id="input-group">
+                        <button id="login"><img src="./google-color-svgrepo-com.svg" alt="" width="20px"></button>
+                    </div>
+                    <div id="input-group" id="account">
+                        <span>Don't have an account?</span>
+                        <a href="">Sign Up</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="parent2" id="sideimg">
+        </div>
+        </div>
+    </main>
+</body>
+
+</html>

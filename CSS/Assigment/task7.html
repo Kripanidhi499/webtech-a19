@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0px;
+            height: 0px;
+            box-sizing: border-box;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        .layout {
+            width: 100vw;
+            height: 100vh;
+            display: grid;
+            grid-template-areas:
+
+                "jungle jungle jungle mountains mountains mountains"
+                "desert desert beach mountains mountains mountains"
+                "icebergs rain beach mountains mountains mountains"
+            ;
+
+
+        }
+        .box{
+            width: auto;
+            height: auto;
+            /* background-color:aquamarine; */
+        }
+
+        .jungle {
+            grid-area: jungle;
+            background-color: aqua;
+        }
+
+        .mountains {
+            grid-area: mountains;
+            background-color: rgb(54, 190, 63);
+        }
+
+        .desert {
+            grid-area: desert;
+            background-color: rgb(63, 54, 190);
+        }
+
+        .beach {
+            grid-area: beach;
+            background-color: rgb(190, 54, 188);
+        }
+
+        .icebergs {
+            grid-area: icebergs;
+            background-color: rgb(190, 106, 54);
+        }
+
+        .rain {
+            grid-area: rain;
+            background-color: rgb(165, 190, 54);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="layout">
+
+        <div class="box jungle">box-1</div>
+        <div class="box mountains">box-2</div>
+        <div class="box desert">box-3</div>
+        <div class="box beach">box-4</div>
+        <div class="box icebergs">box-5</div>
+        <div class="box rain">box-6</div>
+
+    </div>
+</body>
+
+</html>

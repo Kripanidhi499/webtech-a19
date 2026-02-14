@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+
+        .parent {
+            padding: 60px;
+            width: 100vw;
+            height: 100vh;
+            /* background-color: aquamarine; */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* gap: 10px; */
+            transition: all 2s linear;
+
+        }
+
+        .child {
+            margin: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            /* margin: 30px; */
+            width: 400px;
+            height: 450px;
+            /* border: 2px solid black; */
+            border-radius: 15px;
+            transition: all 0.2s linear;
+            overflow: hidden;
+
+
+
+        }
+
+        .child:hover .img {
+            /* transform: scale(1.1); */
+            background-size: 115%;
+
+        }
+
+        .child1:hover {
+            background-color: #f2a7d4;
+        }
+
+        .child2:hover {
+            background-color: #D1BCF9;
+        }
+
+        .child3:hover {
+            background-color: #FFD1AC;
+        }
+
+        .child1 {
+            /* margin: 10x;
+            padding: 10px; */
+            background-color: #FFEEF8;
+            /* box-shadow: #F9B3DD 0px 2px 4px, #F9B3DD 0px 7px 13px -3px, #F9B3DD 0px -3px 0px inset; */
+            border-bottom: 5px solid #F9B3DD;
+        }
+
+        .child2 {
+            background-color: #E6DCFD;
+            border-bottom: 5px solid #D1BCF9;
+            /* box-shadow: #D1BCF9 0px 2px 4px, #D1BCF9 0px 7px 13px -3px, #D1BCF9 0px -3px 0px inset; */
+        }
+
+        .child3 {
+            background-color: #FFEBDA;
+            border-bottom: 5px solid #FFD1AC;
+
+            /* box-shadow: #FFD1AC 0px 2px 4px, #FFD1AC 0px 7px 13px -3px, #FFD1AC 0px -3px 0px inset; */
+        }
+
+        .img {
+            margin: 20px;
+            width: 300px;
+            height: 300px;
+            border-radius: 20px;
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        .img1 {
+
+            background-image: url("	https://notionmind.com/_next/static/media/Conrex.53da3d7f.webp");
+
+        }
+
+        .img2 {
+
+            background-image: url("	https://notionmind.com/_next/static/media/abad.862315ac.webp");
+
+        }
+
+        .img3 {
+
+            background-image: url("https://notionmind.com/_next/static/media/Alcon.f81de2a4.webp");
+
+        }
+
+        .content {
+            width: 80%;
+            display: flex;
+            flex-direction: column;
+            justify-content: start;
+            align-items: start;
+        }
+
+        strong {
+
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        p {
+            font-size: 16px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="parent">
+        <div class="child child1">
+            <div class="content">
+                <strong>Real Estate</strong>
+                <p>Enterprise, Process Automation</p>
+            </div>
+            <div class="position">
+                <div class="img1 img"></div>
+            </div>
+
+        </div>
+        <div class="child child2">
+            <div class="content">
+                <strong>Facility Management</strong>
+                <p>Enterprise,Solution</p>
+            </div>
+            <div class="position">
+                <div class="img2 img">
+                </div>
+            </div>
+
+
+        </div>
+        <div class="child child3">
+            <div class="content">
+                <strong>Healthcare</strong>
+                <p>Enterprise,Digital Tranformation</p>
+            </div>
+            <div class="position">
+                <div class="img3 img">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0px;
+            height: 0px;
+            box-sizing: border-box;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        body{
+            width: 100vw;
+            height: 100vh;
+        }
+
+        .header {
+            margin-left: 250px;
+            width: 400px;
+            height: 50px;
+            background-color: rgb(0, 0, 0);
+            border: 1px solid rgb(254, 254, 254);
+            color: white;
+            text-align: center;
+            border-radius: 5px;
+        }
+
+        .layout {
+            width: 100vw;
+            height: 100vh;
+            display: grid;
+            margin-top: 20px;
+
+
+
+
+
+        }
+
+        .box {
+
+            width: auto;
+            height: auto;
+            border: 1px solid black;
+
+
+
+            display: flex;
+            justify-content: center;
+            /* align-items: center; */
+            position: relative;
+
+        }
+
+        .jungle {
+            /* border: 2px solid rgb(194, 32, 32);   */
+            background-image: url("https://thumbs.dreamstime.com/b/vibrant-tropical-jungle-scene-southeast-asia-showcasing-lush-vegetation-month-august-perfect-eco-tourism-356441121.jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            grid-column: 1/4;
+        }
+
+        .mountains {
+            background-image: url("https://cdn.cdnparenting.com/articles/2018/08/602444213-H-768x525.webp");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            grid-column: 4/8;
+            grid-row: 1/4;
+        }
+
+        .desert {
+
+            background-image: url(" https://www.beautifulworld.com/wp-content/uploads/2018/07/sahara-desert.jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            grid-column: 1/3;
+
+        }
+
+        .beach {
+            background-image: url(" https://i.pinimg.com/1200x/3e/13/33/3e13334c746867842ad72301e82ddb82.jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            grid-column: 3;
+            grid-row: 2/4;
+        }
+
+        .icebergs {
+            background-image: url(" https://media.istockphoto.com/id/693474546/photo/iceberg-floating-in-arctic-sea.jpg?s=612x612&w=0&k=20&c=7JISfbPbqqOXzkwtqBuGJZi5hI1m4xhZTtuQH4kJLIk=");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+
+        .rain {
+            background-image: url(" https://img.freepik.com/free-photo/weather-effects-composition_23-2149853295.jpg?semt=ais_hybrid&w=740&q=80");
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+        span {
+            width: auto;
+            height: auto;
+            align-items: center;
+            background-color: rgba(0, 0, 0, 0.5);
+            font-size: 30px;
+            font-weight: 400;
+            color: white;
+            border-radius: 5px;
+            position: absolute;
+
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <h1>Nature's Gallery</h1>
+    </div>
+    <div class="layout">
+
+        <div class="box jungle"><span>Jungles</span></div>
+        <div class="box mountains"><span>Mountains</span></div>
+        <div class="box desert"><span>Desert</span></div>
+        <div class="box beach"><span>Beach</span></div>
+        <div class="box icebergs"><span>Icebergs</span></div>
+        <div class="box rain"><span>Rain</span></div>
+
+    </div>
+</body>
+
+</html>

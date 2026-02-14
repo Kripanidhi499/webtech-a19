@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+        #headImg {
+            height: 250px;
+            width: 150px auto;
+            /* border: 2px solid black; */
+            background-image: url("https://prod.rockmedialibrary.com/api/public/content/ff061825fa8e44bf8108de5c786c0062?v=4c4f7c7a"
+                );
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+
+        #heading {
+            text-align: center;
+            margin: 20px;
+        }
+
+        .main {
+            width: 1200px;
+            height: 450px;
+            padding: 30px;
+            /* border: 2px solid black; */
+            margin: 30px auto;
+            margin-left: 30px;
+            /* background-color: antiquewhite; */
+            /* width: 20%; */
+            color: whitesmoke;
+
+        }
+
+        .box {
+            width: 235px;
+            height: 180px;
+            padding: 10px;
+            border: none;
+            margin: 10px auto;
+            margin-left: 40px;
+            display: inline-block;
+            /* background-color: rgb(150, 103, 41); */
+            border-radius: 5px;
+            /* width: 20%; */
+            background-size: cover;
+
+        }
+
+        .box:hover {
+            /* box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px; */
+            box-shadow: rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px, rgba(17, 17, 26, 0.1) 0px 24px 80px;
+        }
+
+        .internal {
+            border-radius: 5px;
+            padding-top: 13px;
+            text-align: center;
+            margin-top: 35px;
+            height: 105px;
+            background-color: rgba(0, 0, 0, 0.4);
+
+        }
+
+        .rent {
+            margin: 0;
+            padding: 0;
+            background-color: rgb(240, 59, 59);
+            height: 20px;
+            width: 80px;
+            border-radius: 5px;
+            text-align: center;
+            font-size: 15px;
+            font-weight: 100;
+        }
+
+        .sale {
+            margin: 0;
+            padding: 0;
+            background-color: rgb(168, 161, 54);
+            height: 20px;
+            width: 80px;
+            border-radius: 5px;
+            text-align: center;
+            font-size: 15px;
+            font-weight: 100;
+        }
+
+        button {
+            margin: 5px;
+            height: 30px;
+            width: 90px;
+            border: none;
+            background-color: rgb(74, 200, 74);
+            border-radius: 5px;
+            font-size: 12px;
+            font-weight: 600;
+            color: whitesmoke;
+        }
+
+        #box1 {
+            background-image: url("https://housing-images.n7net.in/4f2250e8/84e881e795df1f3c86cdf5faaa9934e3/v0/large/ganesh_heights_2-lambha-ahmedabad-ganesh_developers.jpeg");
+
+        }
+
+        #box2 {
+            background-image: url("https://housing-images.n7net.in/4f2250e8/c5eac0011ca5537fccfb4014a66827b9/v0/large/swarnim_sentossa-chharodi_1-ahmedabad-swarnim_group.jpeg");
+        }
+
+        #box3 {
+            background-image: url("https://housing-images.n7net.in/4f2250e8/fb19ed9b7c7d0a96c16b0c93b3c682f5/v0/large/propus_clara-vastral-ahmedabad-propus_infracon.jpeg");
+        }
+
+        #box4 {
+            background-image: url("https://housing-images.n7net.in/4f2250e8/15a44280770c53eeeedc5c0a0714f073/v0/large/shivalik_edge-ambli-ahmedabad-shivalik_group.jpeg");
+        }
+
+        #box5 {
+            background-image: url("https://housing-images.n7net.in/4f2250e8/9a56cf8e5eaaa24affbb9b54ecaeca61/v0/large/imperia_grace-zundal-gandhinagar-tcc.jpeg");
+        }
+
+        #box6 {
+            background-image: url("https://housing-images.n7net.in/4f2250e8/04f52719c968f21b53ff9635ad3bc122/v0/large/shannon_sierra-satellite-ahmedabad-shannon_projects_llp.jpeg");
+        }
+
+        #box7 {
+            background-image: url("https://housing-images.n7net.in/4f2250e8/0103dad2d3a5fbdcdc2850bddd6322f1/v0/large/safalam_luxuria-kasindra_gujarat-ahmedabad-sammoda_grandeur_and_harihar_realty.jpeg");
+        }
+
+        #box8 {
+            background-image: url("https://housing-images.n7net.in/4f2250e8/9bec50888df73711918f438d14507fec/v0/large/tapovan_amour-shela-ahmedabad-tapovan_realty.jpeg");
+        }
+    </style>
+</head>
+
+
+<body>
+    <div class="head" id="headImg">
+    </div>
+    <div id="heading">
+        <h1>Recent Properties</h1>
+        <p>Discover how much the latest Properties have been sold for.</p>
+    </div>
+    <div class="main">
+        <div class="box" id="box1">
+            <div class="rent">
+                <p>For Rent</p>
+            </div>
+            <div class="internal">
+                <h4>Ganesh Heights 2 Highlights</h4>
+                <p>📍 Lambha, South East, Laxmipura</p>
+                <button>$3100/months</button>
+
+            </div>
+        </div>
+        <div class="box" id="box2">
+            <div class="sale">
+                <p>For Sale</p>
+            </div>
+            <div class="internal">
+                <h4>Swarnim Sentossa Highlights</h4>
+                <p>📍 Chharodi, North West, Ahmedabad</p>
+                <button>$5200/month</button>
+
+            </div>
+        </div>
+        <div class="box" id="box3">
+            <div class="sale">
+                <p>For Sale</p>
+            </div>
+            <div class="internal">
+                <h4>Shivalik Edge Highlights</h4>
+                <p>📍Ambli, South West, Ahmedabad</p>
+                <button>$3100/months</button>
+
+            </div>
+        </div>
+        <div class="box" id="box4">
+            <div class="rent">
+                <p>For Rent</p>
+            </div>
+            <div class="internal">
+                <h4>Propus Clara Highlights</h4>
+                <p>📍Vastral, South East, Ahmedabad</p>
+                <button>$5000/months</button>
+
+            </div>
+        </div>
+        <div class="box" id="box5">
+            <div class="rent">
+                <p>For Rent</p>
+            </div>
+            <div class="internal">
+                <h4>Imperia Grace</h4>
+                <p>📍Zundal, North West, Ahmedabad</p>
+                <button>$4000/months</button>
+
+            </div>
+        </div>
+        <div class="box" id="box6">
+            <div class="sale">
+                <p>For Sale</p>
+            </div>
+            <div class="internal">
+                <h4>Shannon Sierra Highlights</h4>
+                <p>📍 Satellite, South West, Ahmedabad</p>
+                <button>$3100/months</button>
+
+            </div>
+        </div>
+        <div class="box" id="box7">
+            <div class="rent">
+                <p>For Rent</p>
+            </div>
+            <div class="internal">
+                <h4>Safalam Luxuria Highlights</h4>
+                <p>📍Kasindra, Daskroi, Ahmedabad</p>
+                <button>$4500/months</button>
+
+            </div>
+        </div>
+        <div class="box" id="box8">
+            <div class="sale">
+                <p>For Sale</p>
+            </div>
+            <div class="internal">
+                <h4>Tapovan Amour Highlights</h4>
+                <p> 📍Shela, South West, Ahmedabad</p>
+                <button>$2000/months</button>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

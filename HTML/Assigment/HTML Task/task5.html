@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <center>
+        <h1><mark>Student Registration Form</mark></h1>
+     </center>
+        <form>
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <table>
+                    <tr>
+                        <td>
+                            <lable for="firstname">First Name :</lable>
+                        </td>
+                        <td><input type="text" name="" id="firstname"></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <lable for="lastname">Last Name :</lable>
+                        </td>
+                        <td><input type="text" name="" id="lastname"></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <lable for="email">Email :</lable>
+                        </td>
+                        <td><input type="email" name="" id="email"></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <lable>Phone Number :</lable>
+                        </td>
+                        <td><input type="text" name="" id=""></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label>Date of Birth :</label>
+                        </td>
+                        <td>
+                            <input type="date" name="" id="">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="">Gender :</label>
+                        </td>
+                        <td>
+                            <input type="radio" name="gender" id="">Male
+                            <input type="radio" name="gender" id="">Female
+                        </td>
+                    </tr>
+                </table>
+             </fieldset>
+             <br>
+             <fieldset>
+                <legend>Academic Information</legend>
+                <table>
+                    <tr>
+                        <td>
+                            <lable for="">Select Course :</lable>
+                        </td>
+                        <td>
+                        <select>
+                            <option value="" disabled selected >---Select Your Course---</option>
+                            <option value="Java Full-Stack">Java Full-Stack</option>
+                            <option value="Python Full-Stack">Python Full-Stack</option>
+                            <option value="MERN">MERN</option>
+                            <option value="MEAN">MEAN</option>
+                        </select>
+                      </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <lable>Skills :</lable>
+                        </td>
+                        <td>
+                            <input type="text" name="" id="" list ="skill" placeholder="Select or Type a skills">
+                            <datalist id="skill" >
+                                <option value="JavaScript">JavaScript</option>
+                                <option value="Html">Html</option>
+                                <option value="Css">Css</option>
+                                <option value="PHP">PHP</option>
+                            </datalist>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <lable>Address</lable>
+                        </td>
+                        <td>
+                            <textarea name="" id=""></textarea>
+                        </td>
+                    </tr>
+                </table>
+             </fieldset>
+             <br>
+             <fieldset>
+                <legend>Login Credentials</legend>
+                <table>
+                    <tr>
+                        <td>
+                            <lable>UserName :</lable>
+                        </td>
+                        <td><input type="email" name="" id=""></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <lable>Password :</lable>
+                        </td>
+                        <td><input type="password" name="" id=""></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <lable>Conform Password :</lable>
+                        </td>
+                        <td><input type="password" name="" id=""></td>
+                    </tr>
+                </table>
+             </fieldset>
+             <fieldset>
+                <legend>Declaration</legend>
+                <table>
+                    <tr>
+                        <td>
+                            <input type="checkbox" name="" id="">I agree to the Term & Condtions 
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding-left: 50px;">
+                            <input type="submit" value="Register">
+                            <input type="reset" value="Reset">
+                        </td>
+                    </tr>   
+                    
+                </table>
+             </fieldset>
+        </form>
+   
+</body>
+</html>
